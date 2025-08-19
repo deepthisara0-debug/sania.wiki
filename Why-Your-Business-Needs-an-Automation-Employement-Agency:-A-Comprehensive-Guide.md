@@ -1,0 +1,2 @@
+Perfect 👍 Here’s a more detailed and lengthy blog on Candidate Analytics with all keywords hyperlinked to your websitedopt innovative approaches that provide deeper insights into talent acquisition. One such innovation is [Candidate Analytics](https://perfectoconsultancy.com/automated-screening/)
+—a powerful tool that leverages data, AI, and predictive modeling to help companie
